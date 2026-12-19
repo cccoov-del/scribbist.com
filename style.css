@@ -43,6 +43,8 @@ h1 em { font-family: "Caveat", cursive; font-style: normal; font-weight: 700; co
 .lede { font-size: 19px; color: var(--muted); max-width: 520px; margin: 0 0 28px; }
 .badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font-weight: 600; font-size: 15px; }
+a.badge { text-decoration: none; border-color: #3395FF; transition: background .15s; }
+a.badge:hover { background: #16213f; }
 .badge small { display: block; color: var(--muted); font-weight: 500; font-size: 12px; line-height: 1.2; }
 .badge svg { width: 22px; height: 22px; flex: none; }
 .price-note { font-size: 14px; color: var(--muted); margin: 14px 0 0; }
